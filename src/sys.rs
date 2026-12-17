@@ -1,6 +1,12 @@
 use tauri::webview_version;
 
-#[cfg(target_os = "linux")]
+#[cfg(any(
+    target_os = "linux",
+    target_os = "dragonfly",
+    target_os = "freebsd",
+    target_os = "netbsd",
+    target_os = "openbsd"
+))]
 static ENGINE_NAME: &str = "WebKitGTK";
 
 #[cfg(target_os = "android")]
