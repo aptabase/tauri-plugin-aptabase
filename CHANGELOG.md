@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- Build on FreeBSD, DragonFly BSD, NetBSD and OpenBSD, which use WebKitGTK like Linux; `ENGINE_NAME` was only defined for Linux, Android, Apple platforms and Windows
+
 ## [1.3.0] - 2026-10-16
 
 JavaScript bindings: `@aptabase/tauri` 0.7.0.
